@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Pencatatan Uang</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Pencatatan Uang</h2>
+<h3 id="saldo">Saldo: Rp 0</h3>
+
+<form id="formTransaksi">
+  <input type="date" id="tanggal" required>
+  <select id="jenis">
+    <option value="Pemasukan">Pemasukan</option>
+    <option value="Pengeluaran">Pengeluaran</option>
+  </select>
+  <input type="number" id="jumlah" placeholder="Jumlah" required>
+  <input type="text" id="keterangan" placeholder="Keterangan">
+  <button type="submit">Simpan</button>
+  <button onclick="logout()">Logout</button>
+</form>
+
+<table>
+  <thead>
+    <tr>
+      <th>Tanggal</th>
+      <th>Jenis</th>
+      <th>Jumlah</th>
+      <th>Keterangan</th>
+      <th>Aksi</th>
+    </tr>
+  </thead>
+  <tbody id="dataTransaksi"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
